@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" type="image/png" sizes="48x48" href="./favicon.png" />
+<link rel="icon" href="./favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+<title>Qlo | AI for Commercial Underwriting</title>
+<meta name="description" content="Qlo uses AI to handle underwriting work from submission to renewal, helping commercial MGAs and program administrators write more of the right business without adding headcount." />
+<link rel="canonical" href="https://www.getqlo.com/" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<meta property="og:site_name" content="Qlo" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.getqlo.com/" />
+<meta property="og:title" content="Qlo | Launch your next LoB on an agentic underwriting stack" />
+<meta property="og:description" content="Agents and underwriters operate in the same system. Agents execute the work. Underwriters make the decisions." />
+<meta property="og:image" content="https://www.getqlo.com/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Qlo — Launch your next LoB on an agentic underwriting stack" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Qlo | Launch your next LoB on an agentic underwriting stack" />
+<meta name="twitter:description" content="Agents and underwriters operate in the same system. Agents execute the work. Underwriters make the decisions." />
+<meta name="twitter:image" content="https://www.getqlo.com/og-image.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.getqlo.com/#organization",
+      "name": "Qlo",
+      "legalName": "Qlo, Inc.",
+      "url": "https://www.getqlo.com/",
+      "logo": "https://www.getqlo.com/assets/qlo-mark-orange.png",
+      "description": "Qlo uses AI to handle underwriting work from submission to renewal for commercial MGAs and program administrators.",
+      "email": "founders@getqlo.com",
+      "foundingDate": "2025",
+      "address": { "@type": "PostalAddress", "addressLocality": "San Francisco", "addressRegion": "CA", "addressCountry": "US" },
+      "sameAs": ["https://www.linkedin.com/company/getqlo", "https://www.ycombinator.com/companies/qlo"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.getqlo.com/#website",
+      "url": "https://www.getqlo.com/",
+      "name": "Qlo",
+      "publisher": { "@id": "https://www.getqlo.com/#organization" }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script>document.documentElement.classList.add('mkt-js');</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--mkt-sys-color-surface);
+    color: var(--mkt-sys-color-on-surface);
+    font-family: var(--mkt-sys-typeface-ui);
+    -webkit-font-smoothing: antialiased;
+  }
+  * { box-sizing: border-box; }
+  a { color: var(--mkt-sys-color-on-surface); text-decoration: none; }
+  a:hover { color: var(--mkt-sys-color-accent); }
+  ::selection { background: var(--mkt-sys-color-accent); color: var(--mkt-sys-color-on-accent); }
+  .mkt-shine {
+    color: transparent !important;
+    background-image: linear-gradient(55deg, var(--shine-base) 38%, var(--mkt-sys-color-accent) 50%, var(--shine-base) 62%);
+    background-size: 250% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: mkt-shine-sweep 8.2s linear infinite;
+  }
+  @keyframes mkt-shine-sweep {
+    /* 0-39% is the 3.2s sweep; the rest of the 8.2s cycle holds the line black
+       so the effect reads as "once every five seconds", not as a shimmer. */
+    0% { background-position: 100% 0; animation-timing-function: cubic-bezier(0.5, 0, 0.5, 1); }
+    39% { background-position: 0% 0; }
+    100% { background-position: 0% 0; }
+  }
+  .mkt-glint {
+    color: transparent;
+    background-image: linear-gradient(55deg, var(--mkt-sys-color-on-surface) 42%, #9aa4b5 50%, var(--mkt-sys-color-on-surface) 58%);
+    background-size: 250% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: mkt-shine-sweep 4.8s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+  }
+  /* The same sweep in the accent instead of grey, on a five-second cycle: the
+     keyframes above put the whole travel in the first 39%, so it glints for
+     about two seconds and then holds grey for three. Muted text with orange
+     passing through it, not orange text — the line this is used on is a
+     subordinate clause under an ink heading, so it rests at body grey. */
+  .mkt-glint-accent {
+    color: transparent;
+    background-image: linear-gradient(55deg, var(--mkt-sys-color-on-surface-muted) 44%, var(--mkt-sys-color-accent) 50%, var(--mkt-sys-color-on-surface-muted) 56%);
+    background-size: 260% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: mkt-shine-sweep 5s linear infinite;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .mkt-shine,
+    .mkt-glint,
+    .mkt-glint-accent {
+      animation: none;
+      color: var(--mkt-sys-color-on-surface);
+      background: none;
+    }
+    .mkt-shine { color: var(--mkt-sys-color-on-surface) !important; }
+    .mkt-glint-accent { color: var(--mkt-sys-color-on-surface-muted); }
+  }
+
+
+  /* ===== Button hover states ===== */
+  a.mkt-btn-primary, a.mkt-btn-secondary { transition: background var(--mkt-sys-motion-duration-fast) var(--mkt-sys-motion-easing-standard); }
+  a.mkt-btn-primary:hover { background: var(--mkt-sys-color-primary-hover) !important; color: var(--mkt-sys-color-on-primary) !important; }
+  a.mkt-btn-secondary:hover { background: #ffffff !important; }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 900px) {
+    .g2, .g4 { grid-template-columns: 1fr !important; gap: var(--mkt-ref-size-36) !important; }
+    /* The platform shot scales like an image (its CSS resolves every size
+       against its own width), so stacked screens only need the heading to
+       stay inside the column. */
+    #platform h2 { font-size: clamp(28px, 7vw, 40px) !important; }
+    .g3 { grid-template-columns: repeat(2, 1fr) !important; }
+    .g4 { gap: 0 !important; }
+    .g4 > div { border-right: none !important; border-bottom: 1px solid var(--mkt-sys-color-outline); }
+    .g4 > div:last-child { border-bottom: none; }
+  }
+  @media (max-width: 767px) {
+    h1 { letter-spacing: -0.035em !important; }
+    h2 { letter-spacing: -0.03em !important; }
+    .shot-frame { height: 300px !important; }
+    .g3 { grid-template-columns: 1fr !important; }
+    .card-lg { padding: var(--mkt-ref-size-32) var(--mkt-ref-size-24) !important; }
+  }
+
+  /* ===== Mobile polish ===== */
+  @media (max-width: 767px) {
+    #top { padding-top: var(--mkt-ref-size-48) !important; padding-left: var(--mkt-ref-size-20) !important; padding-right: var(--mkt-ref-size-20) !important; }
+    .hero-wrap { padding-left: var(--mkt-ref-size-20) !important; padding-right: var(--mkt-ref-size-20) !important; margin-top: var(--mkt-ref-size-40) !important; }
+    #top h1 { max-width: 16ch !important; font-size: clamp(32px, 9vw, 44px) !important; }
+    .sec { padding-left: var(--mkt-ref-size-20) !important; padding-right: var(--mkt-ref-size-20) !important; }
+    .card-lg blockquote { font-size: 20px !important; }
+    .card-lg figcaption { flex-wrap: wrap; }
+    .card-lg figcaption > span[style*="margin-left:auto"] { margin-left: 0 !important; width: 100%; text-align: left; }
+    .vision-big { font-size: var(--mkt-sys-typescale-heading-md-size) !important; max-width: 28ch !important; }
+    .mkt-header-inner { padding-left: var(--mkt-ref-size-20) !important; padding-right: 12px !important; gap: var(--mkt-ref-size-12) !important; }
+    .mkt-center {
+      align-items: flex-start !important;
+      text-align: left !important;
+    }
+    .mkt-center .mkt-center-row {
+      justify-content: flex-start !important;
+    }
+    /* Exceptions: the Distinguished logo and the label above it stay centered
+       on mobile — they belong to the centred logo, not the left-set text. */
+    .mkt-center .mkt-center-row.logo-row {
+      justify-content: center !important;
+    }
+    .mkt-center .built-with {
+      align-self: center !important;
+      text-align: center !important;
+    }
+  }
+</style>
+  <script type="module" crossorigin src="./index-CrHkizBC.js"></script>
+  <link rel="modulepreload" crossorigin href="./links-DiBfqJji.js">
+  <link rel="modulepreload" crossorigin href="./apply-form-B4b-olwI.js">
+  <link rel="modulepreload" crossorigin href="./jsx-runtime-D_zvdyIk.js">
+  <link rel="stylesheet" crossorigin href="./links-C7Z6BjVh.css">
+  <link rel="stylesheet" crossorigin href="./apply-form-BUpidq9t.css">
+  <link rel="stylesheet" crossorigin href="./index-BaJVQcE9.css">
+</head>
+<body>
+
+<div style="width:100%; overflow-x:clip">
+
+<header class="mkt-header">
+  <nav class="mkt-header-inner" aria-label="Primary">
+    <div class="nav-side">
+      <a href="#top" style="display:flex; align-items:center">
+        <img src="./qlo-logo.svg" alt="Qlo" style="height:18px; width:auto; display:block" />
+      </a>
+    </div>
+    <div class="nav-links">
+      <a class="pf-label">Lenore&rsquo;s Portfolio Demo</a>
+    </div>
+    <div class="nav-side right"></div>
+  </nav>
+  </header>
+
+<section id="top" class="mkt-center" style="max-width:1180px; margin:0 auto; padding:var(--mkt-ref-size-88) var(--mkt-sys-spacing-page-gutter) 0; display:flex; flex-direction:column; align-items:center; text-align:center; gap:var(--mkt-ref-size-24)">
+  <div style="display:flex; align-items:center; gap:var(--mkt-ref-size-8); border:1px solid var(--mkt-sys-color-outline); border-radius:var(--mkt-sys-shape-corner-pill); padding:var(--mkt-ref-size-8) var(--mkt-ref-size-16); font-size:var(--mkt-sys-typescale-label-sm-size); font-weight:500; color:var(--mkt-sys-color-on-surface-muted)">
+    <span class="mkt-breathe" aria-hidden="true"></span>
+    AI for commercial insurance underwriting
+  </div>
+  <h1 style="margin:0; max-width:19ch; font-size:var(--mkt-sys-typescale-display-size); line-height:1.04; letter-spacing:-0.045em; font-weight:500; text-wrap:balance">One instruction in Outlook replaces all the handoffs.</h1>
+  <p style="margin:0; max-width:46ch; font-size:var(--mkt-sys-typescale-body-lg-size); line-height:1.55; color:var(--mkt-sys-color-on-surface-muted); text-wrap:pretty">Outlook is the interface.<br />Qlo is an AI-native system of record underneath it.</p>
+</section>
+
+<div class="hero-wrap" style="max-width:1180px; margin:var(--mkt-ref-size-64) auto 0; padding:0 var(--mkt-ref-size-32)">
+<!-- The product where the underwriter already is. Everything outside
+       .qha-read and .qha-pane is a PHOTOGRAPH of somebody else's mail client:
+       a real Outlook on the web capture (public/hero/outlook-base.png), its
+       account strings repainted into this page's fiction by
+       scripts/patch-hero-shot.mjs and nothing else touched. It is never
+       named, because we are not it.
+
+       The two live regions sit over the capture in its own coordinates
+       (styles/hero-agent.css): the reading pane, so the mail the demo is
+       about stays sharp when the camera pushes in, and the task pane on the
+       right, which is exactly the deal an add-in gets — Qlo only ever draws
+       inside that column.
+
+       Served in the ANSWERED state: the read-out complete, the question
+       asked. lib/hero-agent.js rewinds it to an empty pane and plays
+       forward. -->
+  <div class="qlo-hero-agent" role="img" aria-label="Qlo's Inbox Agent docked in Outlook. A clearance notice assigning the Harborview Commons submission is open; the agent says it is in appetite and worth writing per the carrier guidelines, notes the worksheet has every document it needs and asks whether to create a submission, the underwriter confirms, it drafts the first EPL quote option from the default values, answers a typed question about the insured's revenue, overrides the premium to $12,000 when asked, and when the underwriter dictates by voice that nothing else needs adjusting it generates the quote letter, opens it for review as a PDF over the window and, on the underwriter's word, sends it back to the broker.">
+   <div class="qha-stage">
+    <img class="qha-shot" src="./outlook-base.png" alt="" width="1922" height="1320" decoding="async" fetchpriority="high" />
+
+    <div class="qha-read">
+      <h3 class="qha-subject">A new submission has been assigned to you: Harborview Commons Property Owners Association</h3>
+      <span class="qha-sum" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M7.4 12.8a1.04 1.04 0 0 0 1.59-.51l.45-1.37a2.3 2.3 0 0 1 1.47-1.48l1.4-.45A1.04 1.04 0 0 0 12.25 7l-1.37-.45A2.3 2.3 0 0 1 9.4 5.08L8.95 3.7a1 1 0 0 0-.82-.68 1.04 1.04 0 0 0-1.15.7l-.46 1.4a2.3 2.3 0 0 1-1.44 1.45L3.7 7a1.04 1.04 0 0 0 .02 1.97l1.37.45a2.3 2.3 0 0 1 1.48 1.48l.46 1.4q.1.3.38.5m.08-7.4.53-1.38.44 1.37a3.3 3.3 0 0 0 2.12 2.12l1.4.53-1.38.45a3.3 3.3 0 0 0-2.11 2.11l-.53 1.38-.45-1.38a3.3 3.3 0 0 0-2.1-2.12L4 7.96 5.4 7.5a3.4 3.4 0 0 0 2.08-2.12m6.06 11.45a.8.8 0 0 0 1.22-.4l.25-.76a1.1 1.1 0 0 1 .68-.68l.77-.25a.8.8 0 0 0-.02-1.52l-.77-.25a1.1 1.1 0 0 1-.68-.68l-.25-.77a.8.8 0 0 0-1.52.01l-.24.76a1.1 1.1 0 0 1-.67.68l-.77.25a.8.8 0 0 0 0 1.52l.77.25a1.1 1.1 0 0 1 .68.68l.25.77q.09.25.3.4m-.92-2.8-.18-.05.19-.06a2.1 2.1 0 0 0 1.3-1.32l.06-.18.05.18a2 2 0 0 0 1.32 1.32l.2.06-.18.06a2 2 0 0 0-1.32 1.32l-.06.18-.06-.18a2 2 0 0 0-1.32-1.32"/></svg>Summarize this email</span>
+
+      <div class="qha-card">
+        <div class="qha-from">
+          <span class="qha-avatar">HI</span>
+          <span class="qha-from-text">
+            <span class="qha-from-name">Harbor Insure <span>&lt;clearance-noreply@harborinsure.com&gt;</span></span>
+            <span class="qha-from-meta">To: Jordan Lee</span>
+          </span>
+          <span class="qha-from-acts" aria-hidden="true">
+            <span class="qha-from-icons">
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6.25 7.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5m-.11 1.92a.5.5 0 1 0-.75.66 3.5 3.5 0 0 0 5.22 0 .5.5 0 0 0-.75-.66 2.5 2.5 0 0 1-3.72 0M10.5 7A.75.75 0 1 1 9 7a.75.75 0 0 1 1.5 0M14 8A6 6 0 1 0 2 8a6 6 0 0 0 12 0M3 8a5 5 0 1 1 10 0A5 5 0 0 1 3 8"/></svg><svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6.35 3.65c.2.2.2.5 0 .7L3.71 7H8.5a5.5 5.5 0 0 1 5.5 5.5.5.5 0 0 1-1 0A4.5 4.5 0 0 0 8.5 8H3.7l2.65 2.65a.5.5 0 0 1-.7.7l-3.5-3.5a.5.5 0 0 1 0-.7l3.5-3.5c.2-.2.5-.2.7 0"/></svg><svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6.35 4.35a.5.5 0 1 0-.7-.7l-3.5 3.5a.5.5 0 0 0 0 .7l3.5 3.5a.5.5 0 0 0 .7-.7L3.21 7.5zm3 0a.5.5 0 1 0-.7-.7l-3.5 3.5a.5.5 0 0 0 0 .7l3.5 3.5a.5.5 0 0 0 .7-.7L6.71 8H8.5a4.5 4.5 0 0 1 4.5 4.5.5.5 0 0 0 1 0A5.5 5.5 0 0 0 8.5 7H6.7z"/></svg><svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M9.65 3.65a.5.5 0 0 0 0 .7L12.29 7H7.5A5.5 5.5 0 0 0 2 12.5a.5.5 0 0 0 1 0A4.5 4.5 0 0 1 7.5 8h4.8l-2.65 2.65a.5.5 0 0 0 .7.7l3.5-3.5a.5.5 0 0 0 0-.7l-3.5-3.5a.5.5 0 0 0-.7 0"/></svg><svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 8a1 1 0 1 1-2 0 1 1 0 0 1 2 0m4 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0m3 1a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/></svg>
+            </span>
+            <span class="qha-from-date">Wed 4/29/2026 10:42 AM</span>
+          </span>
+        </div>
+
+        <!-- Transactional mail, rendered the way that mail actually renders:
+             a brand block, a display heading, one call to action, a key-value
+             section and the grey boilerplate footer. All of it invented — the
+             carrier, the insured and the broker are this page's own fiction. -->
+        <div class="qha-body qha-notice">
+          <span class="qha-nt-brand" aria-hidden="true"><i></i>Harbor Insure</span>
+          <h4 class="qha-nt-h1">A new submission has been assigned to you</h4>
+          <p>Harborview Commons Property Owners Association was submitted by Alex Morgan of Northstar Brokers on April 29, 2026. It passed clearance and is now assigned to you.</p>
+          <p>The broker&rsquo;s email and its 2 attachments are filed against the submission. To review the account before it is worked up, open it in the <u>clearance center</u>.</p>
+          <span class="qha-nt-btn">View submission</span>
+          <p>If you have questions or don&rsquo;t recognize items mentioned in this email, <u>contact clearance</u>.</p>
+          <h4 class="qha-nt-sec">Submission information</h4>
+          <p><b>Insured name:</b> Harborview Commons Property Owners Association</p>
+          <p><b>Broker:</b> Alex Morgan &ndash; Northstar Brokers</p>
+          <p><b>Submission ID:</b> HB-2026-04412</p>
+          <div class="qha-nt-foot" aria-hidden="true">
+            <span>Did you find this email helpful? <u>Yes</u> &nbsp;<u>No</u></span>
+            <span><u>Privacy Statement</u></span>
+            <span>Harbor Insure Specialty Insurance Company, 1180 Harbor Street, Suite 1600, Boston, MA 02110</span>
+            <span class="qha-nt-brand"><i></i>Harbor Insure</span>
+          </div>
+          <div class="qha-nt-acts" aria-hidden="true">
+            <span><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6.35 3.65c.2.2.2.5 0 .7L3.71 7H8.5a5.5 5.5 0 0 1 5.5 5.5.5.5 0 0 1-1 0A4.5 4.5 0 0 0 8.5 8H3.7l2.65 2.65a.5.5 0 0 1-.7.7l-3.5-3.5a.5.5 0 0 1 0-.7l3.5-3.5c.2-.2.5-.2.7 0"/></svg>Reply</span>
+            <span><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M9.65 3.65a.5.5 0 0 0 0 .7L12.29 7H7.5A5.5 5.5 0 0 0 2 12.5a.5.5 0 0 0 1 0A4.5 4.5 0 0 1 7.5 8h4.8l-2.65 2.65a.5.5 0 0 0 .7.7l3.5-3.5a.5.5 0 0 0 0-.7l-3.5-3.5a.5.5 0 0 0-.7 0"/></svg>Forward</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="qha-pane">
+        <div class="qha-pane-apps" aria-hidden="true">
+          <span>Apps</span>
+          <span class="qha-pane-apps-acts"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6.5 3a.5.5 0 0 1 0 1H4.4c-.77 0-1.4.63-1.4 1.4v6.2c0 .77.63 1.4 1.4 1.4h6.2c.77 0 1.4-.63 1.4-1.4V9.5a.5.5 0 0 1 1 0v2.1a2.4 2.4 0 0 1-2.4 2.4H4.4A2.4 2.4 0 0 1 2 11.6V5.4A2.4 2.4 0 0 1 4.4 3zm6.9-1c.33 0 .6.27.6.6v3.65a.5.5 0 0 1-1 0V4.2L8.85 8.35a.5.5 0 0 1-.7-.7L12.29 3.5h-2.04a.5.5 0 0 1 0-1z"/></svg><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m2.59 2.72.06-.07a.5.5 0 0 1 .63-.06l.07.06L8 7.29l4.65-4.64a.5.5 0 0 1 .7.7L8.71 8l4.64 4.65c.18.17.2.44.06.63l-.06.07a.5.5 0 0 1-.63.06l-.07-.06L8 8.71l-4.65 4.64a.5.5 0 0 1-.7-.7L7.29 8 2.65 3.35a.5.5 0 0 1-.06-.63z"/></svg></span>
+        </div>
+
+        <div class="qha-pane-head">
+          <img src="./qlo-mark.svg" alt="" width="22" height="11" />
+          <span class="qha-pane-title">Qlo Inbox Agent</span>
+        </div>
+
+        <div class="qha-pane-body" data-qha-thread>
+          <div class="qha-context" data-seq="1">
+            <span class="qha-ctx-line"><b>Email</b> New submission assigned &mdash; Harborview Commons</span>
+            <span class="qha-ctx-line"><b>Broker</b> Alex Morgan &middot; 2 attachments</span>
+          </div>
+
+          <!-- The agent's opening verdict, then its evidence a beat later —
+               the read-out is the point, so it lands piece by piece. -->
+          <p class="qha-said" data-seq="2">This one looks like a submission you can write.</p>
+
+          <div class="qha-block" data-tone="ready" data-seq="3">
+            <span class="qha-b-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.2 12.3 2.6 2.6 5-5.4"/></svg></span>
+            <div class="qha-b-main">
+              <span class="qha-b-head"><span class="qha-b-title">Worth writing</span><span class="qha-b-state">In appetite</span></span>
+              <dl class="qha-b-pairs"><div><dt>Covered Coverages</dt><dd>EPL</dd></div><div><dt>Policy Period</dt><dd>Effective 06/01/2026 &middot; Expiration 06/01/2027</dd></div><div><dt>Assets</dt><dd>$79,636,000</dd></div><div><dt>FT EE</dt><dd>4</dd></div><div><dt>PT EE</dt><dd>9</dd></div><div><dt>IC</dt><dd>0</dd></div></dl>
+              <span class="qha-b-more">Show more</span>
+            </div>
+          </div>
+
+          <p class="qha-note" data-seq="4">This result is based on the provided <span class="qha-note-chip">carrier guidelines</span>.</p>
+
+          <p class="qha-said" data-seq="5">The worksheet has every document it needs. Create a submission?</p>
+
+          <div class="qha-acts" data-seq="6" data-acts="start">
+            <span class="qha-act" data-act="go">Confirm &amp; Proceed</span>
+            <span class="qha-act">Mark as Reviewed</span>
+          </div>
+
+          <p class="qha-said" data-seq="7">Here is the first quote option, drafted according to your default values.</p>
+
+          <div class="qha-block" data-tone="terms" data-seq="8">
+            <span class="qha-b-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M9 9h6M9 13h6M9 17h3"/></svg></span>
+            <div class="qha-b-main">
+              <span class="qha-b-head"><span class="qha-b-title">Quote option</span><span class="qha-b-state">Default</span></span>
+              <dl class="qha-b-pairs"><div><dt>EPL</dt><dd>$1M limit &middot; $25K retention &middot; $11,092</dd></div><div><dt>EPL Third Party</dt><dd>$1M sublimit &middot; $25K retention</dd></div></dl>
+            </div>
+          </div>
+
+          <p class="qha-said" data-seq="9">Would you like to change anything?</p>
+
+          <div class="qha-turn" data-seq="10">
+            <p class="qha-bubble">What&rsquo;s their revenue this year?</p>
+          </div>
+
+          <p class="qha-said" data-seq="11">$4.2M in the FY26 budget Alex attached. Assessments are $3.6M of it, the rest is commercial rent.</p>
+
+          <div class="qha-turn" data-seq="12">
+            <p class="qha-bubble">Override the premium to $12,000.</p>
+          </div>
+
+          <div class="qha-block" data-tone="terms" data-seq="13">
+            <span class="qha-b-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M9 9h6M9 13h6M9 17h3"/></svg></span>
+            <div class="qha-b-main">
+              <span class="qha-b-head"><span class="qha-b-title">Quote option</span><span class="qha-b-state">Updated</span></span>
+              <dl class="qha-b-pairs"><div><dt>EPL</dt><dd>$1M limit &middot; $25K retention &middot; <b>$12,000</b></dd></div><div><dt>EPL Third Party</dt><dd>$1M sublimit &middot; $25K retention</dd></div></dl>
+            </div>
+          </div>
+
+          <p class="qha-said" data-seq="14">Anything else you&rsquo;d like to adjust?</p>
+
+          <div class="qha-turn" data-seq="15">
+            <p class="qha-bubble">No, generate the quote letter.</p>
+          </div>
+
+          <div class="qha-block" data-tone="ready" data-seq="16">
+            <span class="qha-b-icon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span>
+            <div class="qha-b-main">
+              <span class="qha-b-head"><span class="qha-b-title">Quote letter</span><span class="qha-b-state">Ready</span></span>
+              <span class="qha-doc"><svg style="color:#c4314b" width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2.5 10a1.5 1.5 0 0 1 0 3H2v1.5a.5.5 0 0 1-1 0v-4c0-.28.22-.5.5-.5zM2 12h.5a.5.5 0 0 0 0-1H2zm4-2c.83 0 1.5.67 1.5 1.5v2c0 .83-.67 1.5-1.5 1.5H5a.5.5 0 0 1-.5-.5v-4c0-.28.22-.5.5-.5zm-.5 4H6a.5.5 0 0 0 .5-.5v-2A.5.5 0 0 0 6 11h-.5zm5.5-4a.5.5 0 0 1 0 1H9.5v1h1a.5.5 0 0 1 0 1h-1v1.5a.5.5 0 0 1-1 0v-4c0-.28.22-.5.5-.5zM9.59 1c.39 0 .78.16 1.06.44l2.91 2.91c.28.28.44.67.44 1.06V13a2 2 0 0 1-2 2h-1.59q.09-.24.09-.5V14H12a1 1 0 0 0 1-1V6h-2.5A1.5 1.5 0 0 1 9 4.5V2H6a1 1 0 0 0-1 1v6q-.58.02-1 .38V3c0-1.1.9-2 2-2zM10 4.5c0 .28.22.5.5.5h2.29L10 2.21z"/></svg><span>Harborview Commons &ndash; Quote.pdf<b>2 pages</b></span></span>
+            </div>
+          </div>
+
+          <p class="qha-said" data-seq="17">Send it back to Alex?</p>
+
+          <div class="qha-acts" data-seq="18" data-acts="send">
+            <span class="qha-act" data-act="go">Send to broker</span>
+            <span class="qha-act">Review first</span>
+          </div>
+
+          <p class="qha-said" data-seq="19"><span class="qha-plane" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></span>Sent.</p>
+
+          <!-- The agent composing, shown only during the opening wide shot
+               (styles/hero-agent.css keys it off data-phase="read"): the pane
+               is already at work before the camera goes to look. Without JS no
+               phase is ever set and this never shows. The drawing is the
+               design system's TypingIndicator primitive, dots only — same
+               structure and class names, tokens resolved in hero-agent.css. -->
+          <span class="qha-typing qlo-typing-indicator" data-component="typing-indicator" aria-hidden="true">
+            <span class="qlo-typing-indicator-dots">
+              <span class="qlo-typing-indicator-dot"></span>
+              <span class="qlo-typing-indicator-dot"></span>
+              <span class="qlo-typing-indicator-dot"></span>
+            </span>
+          </span>
+        </div>
+
+        <div class="qha-composer">
+          <div class="qha-composer-box" data-qha-box>
+            <div class="qha-composer-text" data-qha-input><span data-qha-typed>Ask Inbox agent&hellip;</span><span class="qha-caret" aria-hidden="true"></span></div>
+            <button class="qha-mic" type="button" tabindex="-1" aria-hidden="true" data-qha-mic><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3Z"/><path d="M19 11a7 7 0 0 1-14 0"/><path d="M12 18v3"/></svg></button>
+            <button class="qha-send" type="button" tabindex="-1" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+            <!-- The dictation capsule, floated over the thread just above the
+                 box: ✕, the live waveform, ✓ — the OS's own voice pill, redrawn
+                 in stage pixels. Served hidden; lib/hero-agent.js raises it
+                 when the pointer presses the mic, and the last instruction
+                 lands in the box under it in transcription bursts instead of
+                 keystrokes. -->
+            <span class="qha-dictate" data-qha-dictate aria-hidden="true">
+              <span class="qha-dict-btn"><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span>
+              <span class="qha-dict-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="qha-dict-btn qha-dict-ok" data-qha-dict-ok><svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 6.5"/></svg></span>
+            </span>
+          </div>
+          <div class="qha-composer-foot" aria-hidden="true">
+            <span class="qha-hint">Enter to send &middot; Shift+Enter for a new line</span>
+            <span class="qha-composer-icons">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4.5 4.5 0 0 1-.9-8.9 6 6 0 0 1 11.7 1.1A3.9 3.9 0 0 1 17.5 18z"/><path d="M12 9.5v5.5m-2.6-2.3L12 15.3l2.6-2.6"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M13 5v14M15.8 9h1.7M15.8 12h1.7"/></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/><path d="M14 4h6v6M20 4l-8 8"/></svg>
+            </span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- The quote letter, opened over the window. Everything on it is
+           invented: Harbor Insure is not a company, and the insured, the broker
+           and the underwriter are the same fictional people the mail thread
+           uses. It is dressed as a real carrier quote because that is what the
+           underwriter would be checking before it goes out, not because any of
+           it is real. -->
+      <div class="qha-preview" data-qha-preview aria-hidden="true">
+        <div class="qha-pv-bar">
+          <span class="qha-pv-name"><svg style="color:#c4314b" width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2.5 10a1.5 1.5 0 0 1 0 3H2v1.5a.5.5 0 0 1-1 0v-4c0-.28.22-.5.5-.5zM2 12h.5a.5.5 0 0 0 0-1H2zm4-2c.83 0 1.5.67 1.5 1.5v2c0 .83-.67 1.5-1.5 1.5H5a.5.5 0 0 1-.5-.5v-4c0-.28.22-.5.5-.5zm-.5 4H6a.5.5 0 0 0 .5-.5v-2A.5.5 0 0 0 6 11h-.5zm5.5-4a.5.5 0 0 1 0 1H9.5v1h1a.5.5 0 0 1 0 1h-1v1.5a.5.5 0 0 1-1 0v-4c0-.28.22-.5.5-.5zM9.59 1c.39 0 .78.16 1.06.44l2.91 2.91c.28.28.44.67.44 1.06V13a2 2 0 0 1-2 2h-1.59q.09-.24.09-.5V14H12a1 1 0 0 0 1-1V6h-2.5A1.5 1.5 0 0 1 9 4.5V2H6a1 1 0 0 0-1 1v6q-.58.02-1 .38V3c0-1.1.9-2 2-2zM10 4.5c0 .28.22.5.5.5h2.29L10 2.21z"/></svg>Harborview Commons &ndash; Quote.pdf</span>
+          <span class="qha-pv-zoom"><i>&minus;</i>100%<i>+</i></span>
+          <span class="qha-pv-close" data-qha-close><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></span>
+        </div>
+        <div class="qha-pv-scroll" data-qha-pv-scroll>
+          <article class="qha-pv-page">
+            <header class="qha-pv-head">
+              <span class="qha-pv-brand">Harbor Insure<b>SPECIALTY LINES</b></span>
+              <span class="qha-pv-issuer">Harbor Insure Specialty Insurance Company<br /><b>MA License # 048291</b><br />1180 Harbor Street, Suite 1600, Boston, MA 02110<br /><u>harborinsure.com</u></span>
+            </header>
+
+            <h3 class="qha-pv-title">Harbor <b>Association Executive</b></h3>
+            <p class="qha-pv-sub">Executive Lines Primary Association Quote</p>
+            <p class="qha-pv-date"><b>Quote Date:</b> 04/29/2026</p>
+
+            <div class="qha-pv-cols">
+              <div><h5>Quote For:</h5><p>Harborview Commons Property Owners Association<br />412 Harborview Drive<br />Quincy, MA 02171</p></div>
+              <div><h5>Presented To:</h5><p>Alex Morgan<br />Northstar Brokers &ndash; Boston<br />60 State Street, Ste. 700<br />Boston, MA 02109</p></div>
+              <div><h5>Underwriter:</h5><p>Jordan Lee<br />jordan.lee@harborinsure.com</p></div>
+              <div><h5>Insurer:</h5><p>Harbor Insure Specialty Insurance Company<br />AM Best Rating A XV (Excellent)</p></div>
+            </div>
+
+            <p class="qha-pv-lede">Harbor Insure Specialty is pleased to offer the following Quote for Harborview Commons Property Owners Association. Please contact your underwriter with any questions. Thank you for the opportunity.</p>
+
+            <section class="qha-pv-sec"><h4>Proposed Policy Term:</h4><div><p>06/01/2026 to 06/01/2027 12:01 A.M. local time for the Named Insured</p></div></section>
+            <section class="qha-pv-sec"><h4>Renewal of:</h4><div><p>New</p></div></section>
+            <section class="qha-pv-sec"><h4>Policy Form:</h4><div><p>Primary Community Association Executive Liability</p></div></section>
+            <section class="qha-pv-sec"><h4>Coverage Parts Included:</h4><div><p>&#9746; Community Association Executive Liability General Terms and Conditions</p><p>&#9746; Employment Practices Liability Coverage Part</p><p>&#9746; Employment Practices Third Party Liability Coverage</p></div></section>
+            <section class="qha-pv-sec"><h4>Premium:</h4><div><p>Total Policy Premium for all Coverage Parts*: $12,000</p><p>TRIA Premium (included): $0</p><p><i>* Policy Premium does not include applicable surplus lines taxes, surcharges, and fees.</i></p></div></section>
+            <!-- The coverage-part schedule, exactly the table the product
+                 prints: the orange header row naming the columns, the included
+                 mark on the left, and the two parts the pane's quote option
+                 card names at the same figures. -->
+            <section class="qha-pv-sec"><div class="qha-pv-tbl">
+              <span class="qha-pv-th">Included</span><span class="qha-pv-th">Employment Practices Liability Coverage Part</span><span class="qha-pv-th">Shared Limit</span><span class="qha-pv-th">Limit of Liability</span><span class="qha-pv-th">Retention</span>
+              <span class="qha-pv-td is-c">&#9746;</span><span class="qha-pv-td">Employment Practices Liability</span><span class="qha-pv-td is-c">Shared</span><span class="qha-pv-td">1,000,000.00</span><span class="qha-pv-td">25,000.00</span>
+              <span class="qha-pv-td"></span><span class="qha-pv-td">Third Party Liability Coverage</span><span class="qha-pv-td is-c">Sublimit</span><span class="qha-pv-td">1,000,000.00</span><span class="qha-pv-td">25,000.00</span>
+            </div></section>
+            <section class="qha-pv-sec"><h4>Subjectivities:</h4><div><p>This quote is offered subject to receipt, review and acceptance of the following:</p><p class="qha-pv-li">Signed and dated application within 30 days of binding</p><p class="qha-pv-li">Confirmation of bank-account reconciliation workflow and segregation of duties</p></div></section>
+
+            <footer class="qha-pv-foot"><span>Page 1 of 2</span><span>Harbor Insure Specialty Lines</span></footer>
+          </article>
+        </div>
+      </div>
+
+    <!-- The pointer. Lives inside the stage so it is positioned in stage
+         coordinates, and counter-scales so it stays pointer-sized however far
+         the camera is pushed in. -->
+    <span class="qha-cursor" data-qha-cursor aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" stroke="#0f172a" stroke-width="1.4" stroke-linejoin="round"><path d="M5 3.2 18.4 12l-5.6.9L15.5 19l-2.6 1.2-2.7-6.2L5.9 18z"/></svg>
+    </span>
+   </div>
+  </div>
+
+  <!-- The scrubber under the frame: one track for the whole film, a thumb a
+       hand can drag, and Pause. Served hidden — lib/hero-agent.js reveals it
+       past the reduced-motion guard, places the chapter nodes on the track and
+       does all the seeking, so no-JS never shows controls for a film that is
+       not going to move. -->
+  <div class="qha-progress" data-qha-progress hidden>
+    <div class="qha-transport">
+      <button class="qha-transport-btn" type="button" data-qha-toggle aria-label="Pause demo"><span data-qha-toggle-label>Pause</span></button>
+    </div>
+    <div class="qha-scrub" data-qha-scrub role="slider" tabindex="0" aria-label="Demo timeline" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <span class="qha-rail" aria-hidden="true"></span>
+      <span class="qha-rail-fill" data-qha-fill aria-hidden="true"></span>
+      <span class="qha-thumb" data-qha-thumb aria-hidden="true"></span>
+    </div>
+  </div>
+
+</div>
+
+<section class="sec mkt-center" style="max-width:1180px; margin:0 auto; padding:var(--mkt-sys-spacing-section-gap-sm) var(--mkt-sys-spacing-page-gutter) 0; display:flex; flex-direction:column; align-items:center; gap:var(--mkt-ref-size-32); text-align:center">
+  <p class="built-with" style="margin:0; font-size:var(--mkt-sys-typescale-label-sm-size); font-weight:500; letter-spacing:0.09em; text-transform:uppercase; color:var(--mkt-sys-color-on-surface-faint)">Built with commercial underwriting teams</p>
+  <div class="mkt-center-row logo-row" style="display:flex; justify-content:center; width:100%">
+    <img src="./distinguished.png" alt="Distinguished Executive Lines" style="height:52px; width:auto; max-width:100%; display:block" />
+  </div>
+  <p style="margin:var(--mkt-ref-size-8) 0 0; max-width:44ch; font-size:var(--mkt-sys-typescale-heading-md-size); line-height:1.4; letter-spacing:-0.02em; color:var(--mkt-sys-color-on-surface-muted); text-wrap:pretty">Distinguished Programs Executive Lines is already achieving <span class="mkt-glint">3× primary quote throughput</span> with Qlo.</p>
+  <figure class="card-lg" style="position:relative; margin:var(--mkt-ref-size-24) 0 0; width:100%; max-width:720px; text-align:left; border:1px solid var(--mkt-sys-color-outline); border-radius:var(--mkt-sys-shape-corner-lg); background:var(--mkt-sys-color-surface); padding:var(--mkt-ref-size-44) var(--mkt-ref-size-48); display:flex; flex-direction:column; gap:var(--mkt-ref-size-24); overflow:hidden">
+    <blockquote style="position:relative; z-index:1; margin:0; max-width:none; font-size:var(--mkt-sys-typescale-heading-md-size); line-height:1.42; letter-spacing:-0.02em; font-weight:500; color:var(--mkt-sys-color-on-surface); text-wrap:pretty">&ldquo;Our quote throughput is up considerably since going live on Qlo. Quoting is significantly faster, and the team has fully embraced it.&rdquo;</blockquote>
+    <figcaption style="display:flex; align-items:center; gap:var(--mkt-ref-size-12); border-top:1px solid var(--mkt-sys-color-outline); padding-top:var(--mkt-ref-size-24)">
+      <img src="./ryan-becker.png" alt="Ryan Becker" style="width:52px; height:52px; border-radius:var(--mkt-sys-shape-corner-pill); border:1px solid var(--mkt-sys-color-outline); object-fit:cover; object-position:center 18%; display:block" />
+      <div style="display:flex; flex-direction:column; gap:var(--mkt-ref-size-4); min-width:0; flex:1">
+        <span style="font-size:var(--mkt-sys-typescale-body-md-size); font-weight:600; color:var(--mkt-sys-color-on-surface)">Ryan Becker</span>
+        <span style="font-size:var(--mkt-sys-typescale-label-md-size); color:var(--mkt-sys-color-on-surface-muted)">President, Distinguished Executive Lines</span>
+      </div>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- One sentence, told in four beats: We know that → That's why → By → So that.
+     Pure text this time, pinned: the track is four viewports tall, the frame
+     sticks while it scrolls, and each beat hands the stage to the next — the
+     leaving line lifts out the top, the arriving one rises from below
+     (lib/uw-story.js picks the beat from scroll progress; the CSS transitions
+     do the hand-off). Behind the words, a ColorBends shader drifts — the one
+     React island on this page (lib/story-bends.jsx), mounted only while the
+     section is near the viewport and skipped under reduced motion.
+
+     No-JS (html without .mkt-js) collapses the whole apparatus: no pin, no
+     track height, no background — just four stanzas of text down the page.
+
+     The lines are <p>, not headings: four h2s would claim four topics, and
+     this is one sentence with pauses. -->
+<!-- The #story anchor sits on the track, not the section: the section's
+     lead-in padding is above it, so arriving from the nav lands with the
+     pinned viewport (and the centred text) filling the screen exactly. -->
+<section class="sec sub" style="padding-block-start:var(--mkt-sys-spacing-section-gap)">
+  <div class="uws" data-uw-story>
+    <div class="uws-track" id="story" data-uws-track>
+      <div class="uws-pin">
+        <div class="uws-bends" id="story-bends" aria-hidden="true"></div>
+        <div class="uws-slides">
+          <div class="uws-slide is-active" data-uws-slide>
+            <p class="uws-lead">We know that</p>
+            <p class="uws-line">Underwriting contains a few critical risk decisions, surrounded by hundreds of mechanical actions.</p>
+          </div>
+          <div class="uws-slide" data-uws-slide>
+            <p class="uws-lead">That&rsquo;s why</p>
+            <p class="uws-line">We&rsquo;re building <span class="mkt-shine" style="--shine-base: var(--mkt-sys-color-on-surface)">the autonomous underwriter</span>.</p>
+          </div>
+          <div class="uws-slide" data-uws-slide>
+            <p class="uws-lead">That</p>
+            <p class="uws-line">Lives inside real programs.</p>
+            <ul class="uws-points">
+              <li><i></i>Observing decisions</li>
+              <li><i></i>Learning from judgments</li>
+              <li><i></i>Growing with every case</li>
+            </ul>
+          </div>
+          <div class="uws-slide" data-uws-slide>
+            <p class="uws-lead">Eventually</p>
+            <p class="uws-line">Underwriters can focus on making the decisions and building broker relationships.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- @chrome:section sub-agents — the specialists under the four.
+     Left rail selects, right panel explains. The rail advances on its own so
+     the section shows all four without being touched, and stops the moment
+     anyone takes it over; see styles/sub-agents.css and lib/sub-agents.js.
+
+     Served with the FIRST panel open and the rest `hidden`, so with no JS it is
+     still a readable section with one agent explained rather than four stacked
+     on top of each other. -->
+<section id="sub-agents" class="sec sub" style="max-width:1180px; margin:0 auto; padding:var(--mkt-sys-spacing-section-gap) var(--mkt-sys-spacing-page-gutter) 0">
+  <div id="agents">
+    <div class="agt-intro">
+      <p class="agt-intro-left">AI agents that run underwriting operations.</p>
+      <p class="agt-intro-right">Supervisor agents live in your existing channels. Ask in natural language, and they'll coordinate the right specialized agents to do the work.</p>
+    </div>
+
+    <div class="agt-architecture">
+      <div class="agt-sup-block">
+        <span class="agt-block-label">Supervisor Agents</span>
+        <div class="agt-pair-row" data-count="4">
+          <div class="agt-mini">
+            <span class="agt-logo-tile agt-logo-tile--qlo"><img src="./qlo-mark.svg" alt="Qlo" width="59" height="28" /></span>
+            <span class="qa-name">Qlo Agent</span>
+          </div>
+          <div class="agt-mini">
+            <span class="agt-logo-tile"><img src="./outlook.svg" alt="Outlook" width="32" height="30" /></span>
+            <span class="qa-name">Inbox Agent</span>
+          </div>
+          <div class="agt-mini">
+            <span class="agt-logo-tile"><img src="./excel.svg" alt="Excel" width="32" height="30" /></span>
+            <span class="qa-name">Excel Agent</span>
+          </div>
+          <div class="agt-mini">
+            <span class="agt-logo-tile"><img src="./word.svg" alt="Word" width="32" height="30" /></span>
+            <span class="qa-name">Word Agent</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="agt-chat-demo" data-agt-chat>
+      <form class="qlo-chat-composer agt-chat-composer" data-component="chat-composer" aria-label="Supervisor agent prompt examples">
+        <div class="qlo-input-group agt-chat-group" data-component="input-group" data-variant="shadow">
+          <button class="agt-chat-btn agt-chat-btn--ghost" type="button" tabindex="-1" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+          </button>
+          <div class="agt-chat-field" aria-live="polite">
+            <span class="agt-chat-chip" data-agt-chip hidden>endorsement-update.docx</span>
+            <span class="agt-chat-text" data-agt-text>Ask a supervisor agent…</span>
+            <span class="agt-chat-caret" aria-hidden="true"></span>
+          </div>
+          <button class="agt-chat-btn agt-chat-btn--send" type="button" tabindex="-1" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+          </button>
+        </div>
+      </form>
+      <span class="agt-chat-drag" data-agt-drag aria-hidden="true">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
+        endorsement-update.docx
+      </span>
+    </div>
+
+    <div class="agt-flow" aria-hidden="true">
+      <span class="agt-flow-line">
+        <span class="agt-flow-dot"></span>
+      </span>
+    </div>
+  </div>
+
+  <div class="sub-box" data-sub-box>
+    <p class="sub-box-head">Specialized Agents</p>
+    <div class="sub-body">
+    <!-- Each `data-dwell` is its demo's own run (the plan in sub-demo.js, whose
+         totals are noted there) plus about 1.5s of holding the finished state.
+         They are not all the same number on purpose: a flat dwell long enough
+         for the longest demo leaves the shortest one sitting still for over
+         four seconds, and the panel that has stopped moving is the one the eye
+         leaves. Change a plan and change the dwell with it. -->
+    <div class="sub-rail" role="tablist" aria-label="Qlo sub-agents">
+      <button class="sub-tab" type="button" role="tab" id="sub-tab-rater" aria-controls="sub-panel-rater" aria-selected="true" data-sub="rater" data-dwell="6800">Rater Converter</button>
+      <button class="sub-tab" type="button" role="tab" id="sub-tab-intake" aria-controls="sub-panel-intake" aria-selected="false" data-sub="intake" data-dwell="5100">Submission Intake</button>
+      <button class="sub-tab" type="button" role="tab" id="sub-tab-endorsement" aria-controls="sub-panel-endorsement" aria-selected="false" data-sub="endorsement" data-dwell="7300">Endorsement Engine</button>
+      <button class="sub-tab" type="button" role="tab" id="sub-tab-documents" aria-controls="sub-panel-documents" aria-selected="false" data-sub="documents" data-dwell="5300">Document Processing</button>
+    </div>
+    <div class="sub-stage">
+      <div class="sub-panel" role="tabpanel" id="sub-panel-rater" aria-labelledby="sub-tab-rater" data-sub="rater">
+        <p class="sub-panel-lede">Your rating workbook on Qlo,<br />parity checked to match your Excel rating spreadsheet.</p>
+        <!-- The workbook lands, light passes down the card, the form builds,
+             then ONE grey bar runs three passes in place — "Parity check
+             1 / 3" through "3 / 3", a tick landing on the same spot after
+             each — and the green circled check settles on that spot to
+             finish. Served at its final beat with data-done, so no-JS and
+             reduced-motion get a still frame of the checked form;
+             sub-demo.js rewinds to 0 and plays it forward whenever this
+             panel is the open one. -->
+        <div class="sub-demo" data-sub-demo="rater" data-beat="10" data-done aria-hidden="true">
+          <div class="sub-demo-out">
+            <p class="sub-demo-out-head">
+              Submission form
+              <span class="sub-demo-out-count">5 / 5</span>
+              <span class="sub-demo-file">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
+                rater.xlsx
+              </span>
+            </p>
+            <div class="sub-demo-rows">
+              <div class="sub-demo-row" data-at="1" data-on data-wide><span class="sub-demo-lab">Insured Name</span><span class="sub-demo-box"></span></div>
+              <div class="sub-demo-row" data-at="2" data-on><span class="sub-demo-lab">State</span><span class="sub-demo-box"></span></div>
+              <div class="sub-demo-row" data-at="2" data-on><span class="sub-demo-lab">Effective date</span><span class="sub-demo-box"></span></div>
+              <div class="sub-demo-row" data-at="3" data-on data-at-fx><span class="sub-demo-lab">Base Rate<span class="sub-demo-fxtag">&fnof;x</span></span><span class="sub-demo-box"></span></div>
+              <div class="sub-demo-row" data-at="3" data-on data-at-fx><span class="sub-demo-lab">Premium<span class="sub-demo-fxtag">&fnof;x</span></span><span class="sub-demo-box"></span></div>
+            </div>
+            <p class="sub-demo-parity">
+              <span class="sub-demo-parity-bar" aria-hidden="true"><span class="sub-demo-parity-fill"></span></span>
+              <!-- One slot, two marks: the per-pass tick and the final green
+                   badge stack on the same grid cell, so the last check lands
+                   exactly where the three passes ticked. -->
+              <span class="sub-demo-parity-mark" aria-hidden="true">
+                <svg class="sub-demo-check sub-demo-parity-tick" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19 6.5"/></svg>
+                <span class="sub-demo-parity-badge">
+                  <svg class="sub-demo-check" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19 6.5"/></svg>
+                </span>
+              </span>
+              <span class="sub-demo-parity-label">Parity check<span class="sub-demo-parity-count" aria-hidden="true"><span data-parity-count="1">1&nbsp;/&nbsp;3</span><span data-parity-count="2">2&nbsp;/&nbsp;3</span><span data-parity-count="3">3&nbsp;/&nbsp;3</span></span></span>
+            </p>
+          </div>
+          <!-- The file in flight. A sibling of the form rather than a child,
+               because the form clips its overflow and this has to start
+               outside the frame. Absent from the served state and from
+               reduced motion, where the still frame is the form after the
+               drop. -->
+          <span class="sub-demo-drag">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
+            rater.xlsx
+          </span>
+        </div>
+      </div>
+      <div class="sub-panel" role="tabpanel" id="sub-panel-intake" aria-labelledby="sub-tab-intake" data-sub="intake" hidden>
+        <p class="sub-panel-lede">Forward the broker submission email,<br />and it's done in 3 minutes at 99% accuracy.</p>
+        <!-- The form agent 01 produced, empty from the first frame. The email
+             lands and the cells fill one at a time — three read out of the
+             submission, and the last two computed, which is the section's
+             claim about specialists made literal rather than asserted. -->
+        <div class="sub-demo" data-sub-demo="intake" data-beat="6" data-done aria-hidden="true">
+          <div class="sub-demo-out">
+            <p class="sub-demo-out-head">
+              Submission form
+              <span class="sub-demo-out-count">5 / 5</span>
+              <span class="sub-demo-file">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                submission.eml
+              </span>
+            </p>
+            <div class="sub-demo-rows">
+              <div class="sub-demo-row" data-at="1" data-on data-wide><span class="sub-demo-lab">Insured Name</span><span class="sub-demo-box"><span class="sub-demo-val">Harborview Commons POA</span></span></div>
+              <div class="sub-demo-row" data-at="2" data-on><span class="sub-demo-lab">State</span><span class="sub-demo-box"><span class="sub-demo-val">Massachusetts</span></span></div>
+              <div class="sub-demo-row" data-at="3" data-on><span class="sub-demo-lab">Effective date</span><span class="sub-demo-box"><span class="sub-demo-val">06 / 01 / 2026</span></span></div>
+              <div class="sub-demo-row" data-at="4" data-on data-at-fx><span class="sub-demo-lab">Base Rate<span class="sub-demo-fxtag">&fnof;x</span></span><span class="sub-demo-box"><span class="sub-demo-val">0.0418</span></span></div>
+              <div class="sub-demo-row" data-at="5" data-on data-at-fx><span class="sub-demo-lab">Premium<span class="sub-demo-fxtag">&fnof;x</span></span><span class="sub-demo-box"><span class="sub-demo-val">$28,700</span></span></div>
+            </div>
+          </div>
+          <span class="sub-demo-drag">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            submission.eml
+          </span>
+        </div>
+      </div>
+      <div class="sub-panel" role="tabpanel" id="sub-panel-endorsement" aria-labelledby="sub-tab-endorsement" data-sub="endorsement" hidden>
+        <p class="sub-panel-lede">The right endorsements, attached on submission.</p>
+        <!-- The engine first, then the case. A bare card takes the carrier's
+             endorsement forms and grows the engine
+             out of them: state and subclass unset, the three defaults
+             attached. The worksheet and quote option then land the way the
+             other demos take a file, both selects resolve, and the
+             Massachusetts amendatory joins the set. The count moving (3 → 4)
+             is the claim. The toast is CSS-keyed off data-beat (a moment, not
+             an attached thing). Served at its final beat with data-done, so
+             no-JS and reduced-motion get the resolved engine. -->
+        <div class="sub-demo" data-sub-demo="endorsement" data-beat="7" data-done aria-hidden="true">
+          <div class="sub-demo-out">
+            <p class="sub-demo-out-head">
+              Endorsements
+              <span class="sub-demo-out-count" data-count="{n} attached">4 attached</span>
+              <span class="sub-demo-file">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z"/></svg>
+                Endorsement Engine
+              </span>
+            </p>
+            <div class="sub-demo-opts">
+              <span class="sub-demo-opt">
+                <span class="sub-demo-lab">State</span>
+                <span class="sub-demo-sel">
+                  <span class="sub-demo-selval" data-ph data-at="2" data-out data-on>Select</span>
+                  <span class="sub-demo-selval" data-at="5" data-out data-on data-swap>Massachusetts</span>
+                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </span>
+              <span class="sub-demo-opt">
+                <span class="sub-demo-lab">Subclass</span>
+                <span class="sub-demo-sel">
+                  <span class="sub-demo-selval" data-ph data-at="2" data-out data-on>Select</span>
+                  <span class="sub-demo-selval" data-at="5" data-out data-on data-swap>Condo association</span>
+                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                </span>
+              </span>
+            </div>
+            <div class="sub-demo-list">
+              <span class="sub-demo-item" data-at="2" data-on>
+                <svg class="sub-demo-check" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 6.5"/></svg>
+                <span class="sub-demo-code">QLO-101</span>
+                <span class="sub-demo-form">Prior acts</span>
+              </span>
+              <span class="sub-demo-item" data-at="2" data-on>
+                <svg class="sub-demo-check" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 6.5"/></svg>
+                <span class="sub-demo-code">QLO-114</span>
+                <span class="sub-demo-form">Insured vs. insured</span>
+              </span>
+              <span class="sub-demo-item" data-at="2" data-on>
+                <svg class="sub-demo-check" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 6.5"/></svg>
+                <span class="sub-demo-code">QLO-008</span>
+                <span class="sub-demo-form">Employee theft</span>
+              </span>
+              <span class="sub-demo-item" data-at="6" data-on>
+                <svg class="sub-demo-check" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 6.5"/></svg>
+                <span class="sub-demo-code">QLO-MA-01</span>
+                <span class="sub-demo-form">Massachusetts amendatory</span>
+              </span>
+            </div>
+            <span class="sub-demo-toast" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17.5 19 6.5"/></svg>
+              Endorsements updated
+            </span>
+          </div>
+          <!-- Two handoffs. The endorsement forms fly on beat 0; the case —
+               worksheet and quote option as a pair — flies on beat 3, the
+               trailing chip offset and delayed enough to read as a second
+               thing carried, not one card with two names. -->
+          <span class="sub-demo-drag">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
+            endorsements.pdf
+          </span>
+          <span class="sub-demo-drag" data-late>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
+            worksheet.xlsx
+          </span>
+          <span class="sub-demo-drag" data-late data-trail>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></svg>
+            Quote option
+          </span>
+        </div>
+      </div>
+      <div class="sub-panel" role="tabpanel" id="sub-panel-documents" aria-labelledby="sub-tab-documents" data-sub="documents" hidden>
+        <p class="sub-panel-lede">Your own templates, with variables and logic turned into fillable fields.</p>
+        <!-- The carrier's own form arrives and is read, not filled: three
+             regions are boxed on the page and the right-side fields are boxed
+             at the same time. The field values land on the right first, then
+             the page values appear on the left afterward.
+             The formula region keeps its ƒx on both sides of the gap. Served at its final
+             beat with data-done, so no-JS and reduced-motion get a still
+             frame of the mapped page; sub-demo.js rewinds and replays it
+             whenever this panel is the open one. -->
+        <div class="sub-demo" data-sub-demo="documents" data-beat="6" data-done aria-hidden="true">
+          <div class="sub-demo-out">
+            <p class="sub-demo-out-head">
+              Quote letter
+              <span class="sub-demo-file" style="margin-inline-start:auto">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
+                quote-letter.docx
+              </span>
+            </p>
+            <div class="sub-demo-map">
+              <!-- The page and its boxed regions are steps but not fields, so
+                   they carry data-out and stay out of the 3 / 3 — the count
+                   belongs to what the platform gained, not to what was drawn
+                   on the paper. Line widths are content, not styling: each bar
+                   stands in for a run of text of that length. -->
+              <span class="sub-demo-page" data-at="1" data-on data-out>
+                <span class="sub-demo-scan" aria-hidden="true"></span>
+                <span class="sub-demo-doc-head">
+                  <span class="sub-demo-doc-mark" aria-hidden="true"></span>
+                  <span class="sub-demo-doc-name">Quote</span>
+                </span>
+                <span class="sub-demo-doc-line" data-band></span>
+                <span class="sub-demo-zone" data-at="2" data-on data-out style="inline-size:58%">
+                  <span class="sub-demo-zone-val" data-at="4" data-on>TBD - 1 year term</span>
+                </span>
+                <span class="sub-demo-doc-line" style="inline-size:82%"></span>
+                <span class="sub-demo-doc-line" data-band></span>
+                <span class="sub-demo-doc-line" style="inline-size:74%"></span>
+                <span class="sub-demo-zone" data-at="2" data-on data-out style="inline-size:36%">
+                  <span class="sub-demo-zone-val" data-at="5" data-on>$0</span>
+                </span>
+                <span class="sub-demo-doc-line" data-band></span>
+                <span class="sub-demo-doc-line" style="inline-size:88%"></span>
+                <span class="sub-demo-zone" data-at="2" data-on data-out style="inline-size:74%">
+                  <span class="sub-demo-fxtag">&fnof;x</span>
+                  <span class="sub-demo-zone-val" data-at="6" data-on>$24,600</span>
+                </span>
+                <span class="sub-demo-doc-line" style="inline-size:64%"></span>
+                <span class="sub-demo-doc-line" style="inline-size:88%"></span>
+                <span class="sub-demo-doc-line" style="inline-size:70%"></span>
+                <span class="sub-demo-doc-line" style="inline-size:46%; margin-block-start:auto"></span>
+              </span>
+              <div class="sub-demo-map-fields">
+                <div class="sub-demo-row" data-at="2" data-on><span class="sub-demo-lab">Policy period</span><span class="sub-demo-box"><span class="sub-demo-val" data-at="3" data-on>TBD - 1 year term</span></span></div>
+                <div class="sub-demo-row" data-at="2" data-on><span class="sub-demo-lab">Policy fee</span><span class="sub-demo-box"><span class="sub-demo-val" data-at="3" data-on>$0</span></span></div>
+                <div class="sub-demo-row" data-at="2" data-on data-at-fx><span class="sub-demo-lab">Premium<span class="sub-demo-fxtag">&fnof;x</span></span><span class="sub-demo-box"><span class="sub-demo-val" data-at="3" data-on>$24,600</span></span></div>
+              </div>
+            </div>
+          </div>
+          <span class="sub-demo-drag">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
+            quote-letter.docx
+          </span>
+        </div>
+      </div>
+    </div>
+    </div>
+    <!-- The same tail the roster in #agents carries: this is not the ceiling. -->
+    <p class="sub-box-foot">More agents are in development.</p>
+  </div>
+</section>
+
+<!-- HIDDEN, not deleted. The PAS objection is now answered in the enquiry
+     section's lede instead, so this panel was saying it a second time. Bringing
+     it back is uncommenting it and nothing else: the nav's "How it works"
+     entry is the agents section above (#sub-agents) and "Platform" is the
+     platform section below (#platform), not this, so it needs no entry in
+     SECTION_LINKS or in
+     the scroll-spy list at the bottom of this file. If it is ever given one,
+     give it a name of its own — two nav items cannot share a label.
+
+     .card-lg is only the narrow-screen padding hook on this page — site.css is
+     not loaded here, so the radius it carries elsewhere never lands and the
+     testimonial card sets its own too. Without the class, 64px of inset leaves
+     a phone 220px of column.
+
+<section id="how" class="sec" style="max-width:1180px; margin:0 auto; padding:var(––mkt-sys-spacing-section-gap) var(––mkt-sys-spacing-page-gutter) 0">
+  <div class="g2 card-lg" style="display:grid; grid-template-columns:1fr 1fr; gap:var(––mkt-ref-size-64); align-items:center; border:1px solid var(––mkt-sys-color-outline); border-radius:var(––mkt-sys-shape-corner-lg); background:var(––mkt-sys-color-surface); padding:var(––mkt-ref-size-64)">
+    <h2 style="margin:0; font-size:var(––mkt-sys-typescale-heading-xl-size); line-height:1.08; letter-spacing:-0.035em; font-weight:500; text-wrap:balance">Keep your PAS.<br />Start with Qlo.</h2>
+    <p style="margin:0; font-size:var(––mkt-sys-typescale-body-lg-size); line-height:1.6; color:var(––mkt-sys-color-on-surface-muted); text-wrap:pretty">Qlo works alongside your existing policy administration system. Start with one workflow, one program, or one line of business&mdash;without a costly rip-and-replace.</p>
+  </div>
+</section>
+-->
+
+<!-- The last thing to show before asking anyone to fill in a form: the
+     platform everything above lands on. The agents up top work in Outlook;
+     this is the surface where the team works directly and where every action
+     an agent took is on the record to be audited.
+
+     The shot is DOM, not a capture (styles/platform-shot.css): the product's
+     Submissions list redrawn in the product tokens, populated with the same
+     invented Harbor Insure world the hero demo plays in — Jordan Lee's desk,
+     HB-2026 submission numbers, no real account anywhere. It fades out at
+     the bottom because the list is a glimpse of the surface, not a spec of
+     it. -->
+<section id="platform" class="sec mkt-center" style="max-width:1180px; margin:0 auto; padding:var(--mkt-sys-spacing-section-gap) var(--mkt-sys-spacing-page-gutter) 0; display:flex; flex-direction:column; align-items:center; gap:var(--mkt-ref-size-24); text-align:center">
+  <p style="margin:0; font-size:var(--mkt-sys-typescale-label-sm-size); font-weight:500; letter-spacing:0.09em; text-transform:uppercase; color:var(--mkt-sys-color-on-surface-faint)">The Qlo Platform</p>
+  <h2 style="margin:0; max-width:30ch; font-size:var(--mkt-sys-typescale-heading-xl-size); line-height:1.08; letter-spacing:-0.035em; font-weight:500; text-wrap:balance">Your team and the AI agents share the same underwriting workspace.</h2>
+  <p style="margin:0; max-width:54ch; font-size:var(--mkt-sys-typescale-body-lg-size); line-height:1.6; color:var(--mkt-sys-color-on-surface-muted); text-wrap:pretty">Every action they take is visible, traceable, and fully auditable.</p>
+
+  <div class="qps" role="img" style="margin-top:var(--mkt-ref-size-24)" aria-label="The Qlo platform's Submissions list: every submission the agents and the team have worked, each with its coverages, effective date, premium, owner and current user on the record.">
+    <div class="qps-frame" aria-hidden="true">
+      <aside class="qps-rail">
+        <img src="./qlo-mark.svg" alt="" width="22" height="11" />
+        <svg class="is-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="m3 17 2 2 4-4"/><path d="M13 16h8"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10.5" r="1.8"/><path d="M5.8 16c.6-1.7 4.8-1.7 5.4 0"/><path d="M14 9.5h5M14 13h4"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>
+        <svg class="qps-rail-gap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 0 0 .33 1.77l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.6 1.6 0 0 0-1.77-.33 1.6 1.6 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.6 1.6 0 0 0 9.13 19.4a1.6 1.6 0 0 0-1.77.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.6 1.6 0 0 0 .33-1.77 1.6 1.6 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.6 1.6 0 0 0 4.6 9.13a1.6 1.6 0 0 0-.33-1.77l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.6 1.6 0 0 0 1.77.33H9a1.6 1.6 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.6 1.6 0 0 0 1 1.51 1.6 1.6 0 0 0 1.77-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.6 1.6 0 0 0-.33 1.77V9a1.6 1.6 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.6 1.6 0 0 0-1.51 1Z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="10" r="3"/><path d="M6.6 18.4c1.1-2.6 9.7-2.6 10.8 0"/></svg>
+        <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="12" cy="19" r="1.7"/></svg>
+      </aside>
+
+      <div class="qps-main">
+        <h3 class="qps-title">Submissions</h3>
+        <span class="qps-new"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Create a New Submission</span>
+
+        <div class="qps-tabs">
+          <span class="qps-tab is-on">Assigned</span>
+          <span class="qps-tab">Unassigned <b>1</b></span>
+          <span class="qps-tools">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4v16m0 0-3-3m3 3 3-3M17 20V4m0 0-3 3m3-3 3 3"/></svg>
+          </span>
+        </div>
+
+        <div class="qps-filters">
+          <span class="qps-chip">Status<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+          <span class="qps-filter-act">+ Filter</span>
+          <span class="qps-filter-act">Reset</span>
+          <span class="qps-count">312 results</span>
+        </div>
+
+        <div class="qps-hrow">
+          <span class="qps-h">Subm No.<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9 4-4 4 4M8 15l4 4 4-4"/></svg></span>
+          <span class="qps-h">Insured Name<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9 4-4 4 4M8 15l4 4 4-4"/></svg></span>
+          <span class="qps-h">Covered Coverages<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9 4-4 4 4M8 15l4 4 4-4"/></svg></span>
+          <span class="qps-h">Effective Date<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9 4-4 4 4M8 15l4 4 4-4"/></svg></span>
+          <span class="qps-h">Premium<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M12 11.5V16"/></svg></span>
+          <span class="qps-h">Creation Date<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9 4-4 4 4M8 15l4 4 4-4"/></svg></span>
+          <span class="qps-h">Owner<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9 4-4 4 4M8 15l4 4 4-4"/></svg></span>
+          <span class="qps-h">Current User<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9 4-4 4 4M8 15l4 4 4-4"/></svg></span>
+          <span></span>
+        </div>
+
+        <div class="qps-row">
+          <span class="qps-cell">HB-2026-04412</span>
+          <span class="qps-ins"><b>Harborview Commons Property Owners Association</b><span class="qps-sub">Private &middot; Quoted</span></span>
+          <span class="qps-cell">EPL, EPL Third Party</span>
+          <span class="qps-cell">06/01/2026</span>
+          <span class="qps-cell qps-premium">$12,000</span>
+          <span class="qps-when"><span>04/29/2026</span><span class="qps-sub">10:58 AM</span></span>
+          <span class="qps-cell">Jordan Lee</span>
+          <span class="qps-cell">Jordan Lee</span>
+          <span class="qps-kebab"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="12" cy="19" r="1.7"/></svg></span>
+        </div>
+        <div class="qps-row">
+          <span class="qps-cell">HB-2026-04398</span>
+          <span class="qps-ins"><b>Beacon Ridge Condominium Trust</b><span class="qps-sub">Private &middot; In Progress (Quote Stage)</span></span>
+          <span class="qps-cell">D&amp;O side A, B, C, EPL&hellip;</span>
+          <span class="qps-cell">07/01/2026</span>
+          <span class="qps-cell qps-premium is-na">N/A</span>
+          <span class="qps-when"><span>04/27/2026</span><span class="qps-sub">03:12 PM</span></span>
+          <span class="qps-cell">Priya Nair</span>
+          <span class="qps-cell">Jordan Lee</span>
+          <span class="qps-kebab"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="12" cy="19" r="1.7"/></svg></span>
+        </div>
+        <div class="qps-row">
+          <span class="qps-cell">HB-2026-04371</span>
+          <span class="qps-ins"><b>Milltown Artisan Foods, PBC</b><span class="qps-sub">Private &middot; Quoted</span></span>
+          <span class="qps-cell">D&amp;O side A, B, C, EPL&hellip;</span>
+          <span class="qps-cell">05/15/2026</span>
+          <span class="qps-cell qps-premium">$28,700</span>
+          <span class="qps-when"><span>04/24/2026</span><span class="qps-sub">09:41 AM</span></span>
+          <span class="qps-cell">Sam Whitfield</span>
+          <span class="qps-cell">Sam Whitfield</span>
+          <span class="qps-kebab"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="12" cy="19" r="1.7"/></svg></span>
+        </div>
+        <div class="qps-row">
+          <span class="qps-cell">HB-2026-04355</span>
+          <span class="qps-ins"><b>Northgate Property Group, LLC</b><span class="qps-sub">Private &middot; In Progress (Quote Stage)</span></span>
+          <span class="qps-cell">EPL, EPL Third Party</span>
+          <span class="qps-cell">TBD &ndash; 1 year term</span>
+          <span class="qps-cell qps-premium is-na">N/A</span>
+          <span class="qps-when"><span>04/22/2026</span><span class="qps-sub">04:03 PM</span></span>
+          <span class="qps-cell">Jordan Lee</span>
+          <span class="qps-cell">Priya Nair</span>
+          <span class="qps-kebab"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="12" cy="19" r="1.7"/></svg></span>
+        </div>
+        <div class="qps-row">
+          <span class="qps-cell">HB-2026-04340</span>
+          <span class="qps-ins"><b>Cedar &amp; Vine Hospitality, Inc.</b><span class="qps-sub">Private &middot; Quoted</span></span>
+          <span class="qps-cell">D&amp;O side A, B, C, EPL&hellip;</span>
+          <span class="qps-cell">06/15/2026</span>
+          <span class="qps-cell qps-premium">$51,400</span>
+          <span class="qps-when"><span>04/20/2026</span><span class="qps-sub">11:26 AM</span></span>
+          <span class="qps-cell">Priya Nair</span>
+          <span class="qps-cell">Priya Nair</span>
+          <span class="qps-kebab"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="12" cy="19" r="1.7"/></svg></span>
+        </div>
+        <div class="qps-row">
+          <span class="qps-cell">HB-2026-04318</span>
+          <span class="qps-ins"><b>Lantern Hill Schools Foundation</b><span class="qps-sub">Non-Profit &middot; Quoted</span></span>
+          <span class="qps-cell">D&amp;O side A, B, C, EPL&hellip;</span>
+          <span class="qps-cell">07/01/2026</span>
+          <span class="qps-cell qps-premium">$19,250</span>
+          <span class="qps-when"><span>04/17/2026</span><span class="qps-sub">02:47 PM</span></span>
+          <span class="qps-cell">Sam Whitfield</span>
+          <span class="qps-cell">Jordan Lee</span>
+          <span class="qps-kebab"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="12" cy="19" r="1.7"/></svg></span>
+        </div>
+        <div class="qps-row">
+          <span class="qps-cell">HB-2026-04296</span>
+          <span class="qps-ins"><b>Quarry Street Builders, Inc.</b><span class="qps-sub">Private &middot; Submitted</span></span>
+          <span class="qps-cell">EPL</span>
+          <span class="qps-cell">05/31/2026</span>
+          <span class="qps-cell qps-premium is-na">N/A</span>
+          <span class="qps-when"><span>04/15/2026</span><span class="qps-sub">08:19 AM</span></span>
+          <span class="qps-cell">Jordan Lee</span>
+          <span class="qps-cell">Jordan Lee</span>
+          <span class="qps-kebab"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="12" cy="19" r="1.7"/></svg></span>
+        </div>
+        <div class="qps-row">
+          <span class="qps-cell">HB-2026-04270</span>
+          <span class="qps-ins"><b>Bayside Marina Holdings, LLC</b><span class="qps-sub">Private &middot; Quoted</span></span>
+          <span class="qps-cell">D&amp;O side A, B, C, EPL&hellip;</span>
+          <span class="qps-cell">06/01/2026</span>
+          <span class="qps-cell qps-premium">$44,900</span>
+          <span class="qps-when"><span>04/12/2026</span><span class="qps-sub">05:34 PM</span></span>
+          <span class="qps-cell">Priya Nair</span>
+          <span class="qps-cell">Sam Whitfield</span>
+          <span class="qps-kebab"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="12" cy="19" r="1.7"/></svg></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- The second shot: the Logs timeline for ONE of those submissions —
+       Beacon Ridge, the row above that reads "In Progress (Quote Stage)"
+       with no premium yet, because what the panel below shows is why: the
+       Qlo agent just drafted the quote option and nobody has finalized it.
+       Overlaps the list like a window opened on top of it. Same fiction,
+       same tokens, same one-design-pixel scaling as .qps
+       (styles/platform-shot.css); markers grow a real hover bubble naming
+       who made each change — the team by name, the agent as "Qlo agent" —
+       and the quote option the agent produced folds open below. -->
+  <div class="qlg" role="img" aria-label="The Logs timeline for one submission: every published operation, by lane. Hovering a marker names who made the change — an underwriter by name, or the Qlo agent. A selected change shows the Qlo agent created a draft quote option at the quote stage, with the full quote option it produced attached below.">
+    <div class="qlg-frame" aria-hidden="true">
+      <header class="qlg-head">
+        <div>
+          <h3 class="qlg-title">Logs</h3>
+          <p class="qlg-sub">HB-2026-04398 &middot; Beacon Ridge Condominium Trust &middot; 9 published operations, 162 mutation facts</p>
+        </div>
+        <span class="qlg-pills"><b class="is-on">Category</b><b>Stage</b></span>
+      </header>
+
+      <div class="qlg-canvas">
+        <!-- Day-boundary rules, drawn once behind every lane. -->
+        <div class="qlg-rules"><i style="left:33.33%"></i><i style="left:66.66%"></i></div>
+
+        <span class="qlg-lab">Submission <b>6</b></span>
+        <div class="qlg-lane">
+          <span class="qlg-mk" style="left:5%"><b>1</b><span class="qlg-tip"><span>Submission created &middot; <i class="qlg-dot"></i>Priya Nair</span><span class="qlg-tip-at">04/27/2026 09:06 PDT</span></span></span>
+          <span class="qlg-mk" style="left:11%"><b>18</b><span class="qlg-tip"><span>Application documents extracted &middot; <i class="qlg-dot is-agent"></i>Qlo agent</span><span class="qlg-tip-at">04/27/2026 09:12 PDT</span></span></span>
+          <span class="qlg-mk" style="left:24%"><b>2</b><span class="qlg-tip"><span>Broker correspondence attached &middot; <i class="qlg-dot"></i>Jordan Lee</span><span class="qlg-tip-at">04/27/2026 14:47 PDT</span></span></span>
+          <span class="qlg-mk" style="left:41%"><b>3</b><span class="qlg-tip"><span>Loss runs summarized &middot; <i class="qlg-dot is-agent"></i>Qlo agent</span><span class="qlg-tip-at">04/28/2026 10:15 PDT</span></span></span>
+          <span class="qlg-mk" style="left:60%"><b>1</b><span class="qlg-tip"><span>Worksheet saved &middot; <i class="qlg-dot"></i>Jordan Lee</span><span class="qlg-tip-at">04/28/2026 16:03 PDT</span></span></span>
+          <span class="qlg-mk is-open" style="left:80%"><b>1</b><span class="qlg-tip"><span>Insured details updated &middot; <i class="qlg-dot"></i>Priya Nair</span><span class="qlg-tip-at">04/30/2026 11:26 PDT</span></span></span>
+        </div>
+
+        <span class="qlg-lab">Quote option <b>2</b></span>
+        <div class="qlg-lane">
+          <span class="qlg-mk is-sel" style="left:47%"><b>9</b><span class="qlg-tip"><span>Draft quote option created &middot; <i class="qlg-dot is-agent"></i>Qlo agent</span><span class="qlg-tip-at">04/28/2026 10:42 PDT</span></span></span>
+          <span class="qlg-mk" style="left:90%"><b>1</b><span class="qlg-tip"><span>Quote option updated &middot; <i class="qlg-dot"></i>Jordan Lee</span><span class="qlg-tip-at">04/30/2026 15:12 PDT</span></span></span>
+        </div>
+
+        <span class="qlg-lab">Endorsement <b>0</b></span>
+        <div class="qlg-lane"></div>
+
+        <span class="qlg-lab">Subjectivity <b>1</b></span>
+        <div class="qlg-lane">
+          <span class="qlg-mk" style="left:54%"><b>2</b><span class="qlg-tip"><span>Subjectivities added &middot; <i class="qlg-dot"></i>Priya Nair</span><span class="qlg-tip-at">04/28/2026 13:30 PDT</span></span></span>
+        </div>
+
+        <span></span>
+        <div class="qlg-axis"><span style="left:16.67%">04/27</span><span style="left:50%">04/28</span><span style="left:83.33%">04/30</span></div>
+
+        <span></span>
+        <div class="qlg-range"><span>04/27/2026 09:06 PDT &ndash; 04/30/2026 15:12 PDT</span><i>&middot; 3 days with activity out of 4 &mdash; columns are equal width, so the gaps are not</i></div>
+      </div>
+
+      <div class="qlg-detail">
+        <div class="qlg-event">
+          <div class="qlg-event-head">
+            <div>
+              <span class="qlg-event-title">Draft quote option created</span>
+              <span class="qlg-event-sub">9 changes recorded</span>
+            </div>
+            <time>04/28/2026 10:42 PDT</time>
+          </div>
+
+          <div class="qlg-event-meta">
+            <span class="qlg-actor"><i class="qlg-dot is-agent"></i>Qlo agent</span>
+            <span>Quote stage</span>
+            <span>1 attachment</span>
+          </div>
+
+          <details class="qlg-qo">
+            <summary tabindex="-1">
+              <span>
+                <span class="qlg-qo-name">Quote Option 1 &middot; Draft</span>
+                <span class="qlg-qo-sub">4 coverages &middot; $28,400 total annual premium</span>
+              </span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <div class="qlg-qo-body">
+              <div class="qlg-qo-hrow"><span>Coverage</span><span>Shared / Separate</span><span>Limit</span><span>Retention</span><span>Premium</span></div>
+              <div class="qlg-qo-row"><span>D&amp;O Side A, B, C</span><span>Shared</span><span>$1,000,000</span><span>$25,000</span><span>$16,900</span></div>
+              <div class="qlg-qo-row"><span>EPL</span><span>Shared</span><span>$1,000,000</span><span>$25,000</span><span>$8,300</span></div>
+              <div class="qlg-qo-row"><span>EPL Third Party</span><span>Shared</span><span>$1,000,000</span><span>$25,000</span><span>$1,400</span></div>
+              <div class="qlg-qo-row"><span>Fiduciary</span><span>Separate</span><span>$1,000,000</span><span>$0</span><span>$1,800</span></div>
+              <div class="qlg-qo-total"><span>Total annual premium</span><span>$28,400</span></div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join" class="sec" style="max-width:1180px; margin:0 auto; padding:var(--mkt-sys-spacing-section-gap) var(--mkt-sys-spacing-page-gutter) 0">
+  <!-- A line and a sentence. What the form leads to is the four steps under it,
+       so nothing else needs to be said above. -->
+  <p class="af-slots af-slots-top"><span class="mkt-breathe" aria-hidden="true"></span>A few partner slots open for 2026</p>
+  <h2 style="margin:0; text-align:center; font-size:var(--mkt-sys-typescale-heading-xl-size); line-height:1.05; letter-spacing:-0.04em; font-weight:500; text-wrap:balance">Run your own book on Qlo today</h2>
+  <p class="af-lede">Onboard a new program onto Qlo&rsquo;s underwriting stack, on your own forms and your own rates. Your existing PAS stays exactly where it is.</p>
+
+  <!-- The whole of what the form leads to, before the form asks for anything.
+       Text only: the drawings that were here made four sequential steps read as
+       four parallel things to look at. -->
+  <ol class="ob">
+    <li class="ob-step"><span class="ob-name">Submit the form</span></li>
+    <li class="ob-step"><span class="ob-name">We&rsquo;ll schedule a call</span></li>
+    <li class="ob-step"><span class="ob-name">Share your materials</span></li>
+    <li class="ob-step"><span class="ob-name">Go live within two weeks</span></li>
+  </ol>
+
+  <!-- Submissions land in Slack via this site's own Worker
+       (worker/index.js, POST /api/apply → Incoming Webhook). Same-origin, so a
+       send round-trips in well under a second. Keep in step with the About
+       page's copy. -->
+  <form class="af" data-apply-form action="/api/apply" method="post" aria-label="Tell us about your program">
+    <!-- Honeypot: no person sees or fills this; bots that do are dropped
+         silently by the Worker. Kept out of the accessibility tree and the
+         tab order so it cannot trap a screen reader or keyboard user. -->
+    <div aria-hidden="true" style="position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)">
+      <label for="af-website">Website</label>
+      <input id="af-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+    </div>
+    <!-- Paired by what the rows mean in a two-column grid: the company and its
+         book, the person and their role, then how to reach them. -->
+    <div class="af-grid">
+      <div class="af-field">
+        <label class="af-label" for="af-company">Company name <span class="af-req" aria-hidden="true">*</span></label>
+        <input class="af-input" id="af-company" name="company" type="text" autocomplete="organization" required />
+      </div>
+
+      <div class="af-field">
+        <label class="af-label" for="af-line">Line of business <span class="af-req" aria-hidden="true">*</span></label>
+        <select class="af-input af-select" id="af-line" name="line_of_business" required>
+          <option value="" disabled selected>Select a line</option>
+          <option value="Financial lines">Financial lines</option>
+          <option value="Management &amp; professional liability">Management &amp; professional liability</option>
+          <option value="Transportation">Transportation</option>
+          <option value="Trucking">Trucking</option>
+          <option value="Environmental">Environmental</option>
+          <option value="Construction">Construction</option>
+          <option value="Contractor">Contractor</option>
+          <option value="Inland Marine">Inland Marine</option>
+          <option value="Others">Others</option>
+        </select>
+        <!-- Shown only when "Others" is picked. Disabled while hidden so it
+             neither validates nor submits an empty value. -->
+        <div class="af-other" id="af-line-other-wrap" hidden>
+          <label class="af-label" for="af-line-other">Which line of business? <span class="af-req" aria-hidden="true">*</span></label>
+          <input class="af-input" id="af-line-other" name="line_of_business_other" type="text" required disabled />
+        </div>
+      </div>
+
+      <div class="af-field">
+        <label class="af-label" for="af-name">Contact name <span class="af-req" aria-hidden="true">*</span></label>
+        <input class="af-input" id="af-name" name="name" type="text" autocomplete="name" required />
+      </div>
+
+      <div class="af-field">
+        <label class="af-label" for="af-title">Job title <span class="af-req" aria-hidden="true">*</span></label>
+        <input class="af-input" id="af-title" name="title" type="text" autocomplete="organization-title" required />
+      </div>
+
+      <div class="af-field">
+        <label class="af-label" for="af-email">Email <span class="af-req" aria-hidden="true">*</span></label>
+        <input class="af-input" id="af-email" name="email" type="email" autocomplete="email" required />
+      </div>
+
+      <div class="af-field">
+        <label class="af-label" for="af-phone">Phone <span class="af-optional">&mdash; optional</span></label>
+        <input class="af-input" id="af-phone" name="phone" type="tel" autocomplete="tel" />
+      </div>
+
+      <div class="af-field is-wide">
+        <label class="af-label" for="af-friction">What bothers you the most? <span class="af-optional">&mdash; optional</span></label>
+        <textarea class="af-textarea" id="af-friction" name="friction" rows="3"></textarea>
+      </div>
+    </div>
+
+    <div class="af-actions">
+      <button class="af-send" type="submit">Submit</button>
+    </div>
+  </form>
+
+</section>
+
+<!-- HIDDEN, not deleted. Uncomment to bring the vision section back, and
+     restore the two "Vision" links in chrome/siteChrome.js with it (the nav
+     list and the footer column) — a nav item pointing at a commented-out
+     anchor scrolls nowhere.
+
+<section id="vision" class="sec" style="max-width:1180px; margin:0 auto; padding:var(––mkt-sys-spacing-section-gap) var(––mkt-sys-spacing-page-gutter) 0">
+  <div class="mkt-center" style="display:flex; flex-direction:column; align-items:center; gap:var(––mkt-ref-size-28); text-align:center">
+    <p style="margin:0; font-size:var(––mkt-sys-typescale-label-sm-size); font-weight:500; letter-spacing:0.09em; text-transform:uppercase; color:var(––mkt-sys-color-on-surface-faint)">Vision</p>
+    <h2 style="margin:0; max-width:28ch; font-size:var(––mkt-sys-typescale-heading-xl-size); line-height:1.05; letter-spacing:-0.04em; font-weight:500; text-wrap:balance">The underwriting system of record for the AI era.</h2>
+    <p style="margin:0; max-width:56ch; font-size:var(––mkt-sys-typescale-body-lg-size); line-height:1.6; color:var(––mkt-sys-color-on-surface-muted); text-wrap:pretty">Every era of insurance has run on an underwriting system of record. The AI era needs one built for it, where the workflow, the data, and the decisions live together on a surface underwriters actually trust.</p>
+    <p style="margin:var(––mkt-ref-size-8) 0 0; font-size:var(––mkt-sys-typescale-heading-md-size); line-height:1.35; letter-spacing:-0.02em; font-weight:500; color:var(––mkt-sys-color-on-surface)">We believe Qlo will be that system.</p>
+  </div>
+</section>
+-->
+
+<footer class="mkt-footer">
+  <div class="mkt-footer-grid">
+    <div class="mkt-footer-brand">
+      <img class="mkt-footer-brand-logo" src="./qlo-logo.svg" alt="Qlo" />
+      <span class="mkt-footer-yc">
+        <img src="./YC-Logo-Square.svg" alt="" width="16" height="16" />
+        Backed by Y Combinator
+      </span>
+      <p class="mkt-footer-contact">Any questions? Contact <a href="mailto:founders@getqlo.com">founders@getqlo.com</a></p>
+    </div>
+    <div class="mkt-footer-col">
+      <div class="mkt-footer-col-head">Product</div>
+      <a href="/#top">Product</a>
+      <a href="/#story">Insight</a>
+      <a href="/#sub-agents">How it works</a>
+      <a href="/#platform">Platform</a>
+      <a href="/#join">Join now</a>
+    </div>
+    <div class="mkt-footer-col">
+      <div class="mkt-footer-col-head">Company</div>
+      <a href="/about">About</a>
+      <!-- The one place a demo booking survives the nav's CTA becoming the
+           enquiry form: some people want fifteen minutes before they want to
+           hand over a company name and a line of business. -->
+      <a href="https://cal.com/ryan-from-qlo/demo" target="_blank" rel="noopener">Book a demo</a>
+      <a href="https://www.linkedin.com/company/getqlo" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://status.getqlo.com" target="_blank" rel="noopener">Status</a>
+    </div>
+    <div class="mkt-footer-col">
+      <div class="mkt-footer-col-head">Legal</div>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+      <a href="/security">Security</a>
+    </div>
+  </div>
+  <div class="mkt-footer-rule"></div>
+  <div class="mkt-footer-bottom">
+    <span class="mkt-footer-copy">© 2026 Qlo, Inc. All rights reserved.</span>
+    <span class="mkt-footer-soc">
+      <span class="mkt-breathe" aria-hidden="true"></span>
+      <span>SOC 2 Type II — audit in progress with</span>
+      <a href="https://www.vanta.com" target="_blank" rel="noopener" aria-label="Vanta">
+        <img src="./vanta.svg" alt="Vanta" />
+      </a>
+    </span>
+  </div>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  var el = document.getElementById('shine-line');
+  if (!el) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  /* The sweep loops now, so it is tied to visibility rather than played once:
+     it runs while the line is on screen and stops when it is not, instead of
+     cycling behind the reader for the rest of the session. */
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      el.classList.toggle('mkt-shine', entry.isIntersecting);
+    });
+  }, { threshold: 0.6 });
+
+  observer.observe(el);
+})();
+</script>
+<script>
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"], .mkt-mobile-menu a[href^="#"]'));
+  if (!links.length) return;
+
+  // Match page order so the highlight walks left→right while scrolling.
+  var sections = ['top', 'sub-agents', 'platform']
+    .map(function (id) { return document.getElementById(id); })
+    .filter(Boolean);
+  if (!sections.length) return;
+
+  var ticking = false;
+  function update() {
+    ticking = false;
+    var header = document.querySelector('header');
+    var lead = (header ? header.offsetHeight : 64) + 28;
+    var y = window.scrollY + lead;
+    var current = null;
+    for (var i = 0; i < sections.length; i++) {
+      if (sections[i].offsetTop <= y) current = sections[i].id;
+    }
+    // Below the last tracked section the reader is on the platform section and
+    // the form, neither of which is in the nav. Nothing lit is right there;
+    // leaving the last item lit claims they are still in it for two screens.
+    var last = sections[sections.length - 1];
+    if (current === last.id && y > last.offsetTop + last.offsetHeight) current = null;
+    links.forEach(function (l) {
+      var href = l.getAttribute('href') || '';
+      var id = href.charAt(0) === '#' ? href.slice(1) : '';
+      l.classList.toggle('active', !!current && id === current);
+    });
+  }
+  function onScroll() {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+})();
+</script>
+
+<!-- portfolio-mode: 作品集展示用，所有連結、按鈕連結與表單送出都不作用，畫面完全保留 -->
+<style>a[href]{cursor:default}
+.nav-links a.pf-label,.nav-links a.pf-label:hover{color:var(--mkt-sys-color-on-surface-muted);cursor:default}
+@media(max-width:767px){.mkt-header .nav-links{display:flex!important;margin-left:auto}}</style>
+<script>
+(function(){
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href]');
+    if(a){e.preventDefault();e.stopImmediatePropagation();}
+    var btn=e.target.closest&&e.target.closest('button[type=submit],input[type=submit]');
+    if(btn&&btn.form){e.preventDefault();e.stopImmediatePropagation();}
+  },true);
+  document.addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation();},true);
+})();
+</script>
+</body>
+</html>
